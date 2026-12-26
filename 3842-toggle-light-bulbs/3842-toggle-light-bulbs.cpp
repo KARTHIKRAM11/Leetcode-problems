@@ -6,6 +6,6 @@ public:
             if (!on.erase(x))
                 on.insert(x);
 
-        return {on.begin(), on.end()};  // std::set is already sorted
+        return {on.begin(), on.end()}; 
     }
 };
